@@ -1,5 +1,5 @@
 ## Exercício 1: 
-O script avalia números até cem, e mostra se são pares ou ímpares.
+O script avalia números até 100, e mostra se são pares ou ímpares.
 
 <img width="222" height="106" alt="Captura de tela 2026-05-19 093544" src="https://github.com/user-attachments/assets/da05b215-8ed0-490c-839e-0fe4c65a2100" />
 
